@@ -11,6 +11,8 @@ use portalium\theme\widgets\Panel;
 $this->title = $model->title;
 ?>
 
+    <div class="content-body">
     <?php
     echo Html::decode($model->body);
     ?>
+    </div>
